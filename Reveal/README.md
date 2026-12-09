@@ -1,4 +1,4 @@
-# Reveal – Windows Memory Forensics
+# Reveal
 
 **Platform:** CyberDefenders
 **Category:** Endpoint Forensics
